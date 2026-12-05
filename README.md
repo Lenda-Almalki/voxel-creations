@@ -1,4 +1,5 @@
 # Voxel Lily Bouquet 💐
+<img width="2884" height="1804" alt="image" src="https://github.com/user-attachments/assets/507de898-1ba1-435a-b759-715fa3592f1e" />
 
 ![Voxel Lily Bouquet](bouquet_spin.gif)
 

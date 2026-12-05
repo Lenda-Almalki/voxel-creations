@@ -1,6 +1,6 @@
 """
 Voxel Lily Bouquet
-Created by Lenda Almalki (ليندا المالكي)
+Created by Lenda Almalki (لورين)
 Instagram: @LENDA_ALM   TikTok: @LOLIA_I
 (c) 2026 Lenda Almalki. All rights reserved.
 
